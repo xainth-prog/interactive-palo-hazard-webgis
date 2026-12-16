@@ -1,0 +1,1594 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "F01",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              125.00009,
+              11.18622
+            ],
+            [
+              124.99752,
+              11.18642
+            ],
+            [
+              124.99539,
+              11.18273
+            ],
+            [
+              124.99942,
+              11.18279
+            ],
+            [
+              124.99252,
+              11.17705
+            ],
+            [
+              124.9945,
+              11.17207
+            ],
+            [
+              124.98633,
+              11.1695
+            ],
+            [
+              124.98581,
+              11.17393
+            ],
+            [
+              124.98161,
+              11.17514
+            ],
+            [
+              124.98221,
+              11.16962
+            ],
+            [
+              124.97443,
+              11.17003
+            ],
+            [
+              124.9822,
+              11.16736
+            ],
+            [
+              124.99514,
+              11.17188
+            ],
+            [
+              124.99527,
+              11.16465
+            ],
+            [
+              125.00003,
+              11.17755
+            ],
+            [
+              124.99615,
+              11.17341
+            ],
+            [
+              124.99389,
+              11.17704
+            ],
+            [
+              125.00079,
+              11.1826
+            ],
+            [
+              124.99752,
+              11.18552
+            ],
+            [
+              125.00009,
+              11.18622
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "F01",
+        "name": "North-central flood area",
+        "feature_type": "Flood",
+        "risk_level": "Low",
+        "capacity_or_notes": "NOAH 100-year rainfall scenario. Selected, simplified flood susceptibility area.",
+        "source_url": "https://services1.arcgis.com/RTK5Unh1Z71JKIiR/ArcGIS/rest/services/Leyte_Initial_Hazard_Mapping/FeatureServer/2",
+        "coordinate_source_url": "",
+        "source_feature": "OBJECTID 1; component 5209 (zero-based)",
+        "latitude": 11.17364,
+        "longitude": 124.99053
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "F02",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              125.0073,
+              11.15734
+            ],
+            [
+              125.0049,
+              11.15464
+            ],
+            [
+              124.99794,
+              11.15415
+            ],
+            [
+              124.99696,
+              11.15813
+            ],
+            [
+              124.99412,
+              11.15689
+            ],
+            [
+              124.98425,
+              11.1603
+            ],
+            [
+              124.98574,
+              11.16363
+            ],
+            [
+              124.98381,
+              11.16274
+            ],
+            [
+              124.98407,
+              11.15985
+            ],
+            [
+              124.99401,
+              11.15463
+            ],
+            [
+              124.99584,
+              11.15489
+            ],
+            [
+              124.99503,
+              11.1567
+            ],
+            [
+              124.99659,
+              11.1575
+            ],
+            [
+              124.99721,
+              11.15352
+            ],
+            [
+              124.99959,
+              11.15342
+            ],
+            [
+              125.00058,
+              11.15158
+            ],
+            [
+              124.99846,
+              11.14936
+            ],
+            [
+              124.9972,
+              11.15274
+            ],
+            [
+              124.99271,
+              11.15238
+            ],
+            [
+              124.99233,
+              11.14976
+            ],
+            [
+              124.99298,
+              11.15111
+            ],
+            [
+              124.99844,
+              11.14701
+            ],
+            [
+              124.99906,
+              11.14402
+            ],
+            [
+              125.00062,
+              11.14401
+            ],
+            [
+              124.99909,
+              11.148
+            ],
+            [
+              125.00103,
+              11.14979
+            ],
+            [
+              125.00734,
+              11.14957
+            ],
+            [
+              125.00604,
+              11.14704
+            ],
+            [
+              125.00933,
+              11.14657
+            ],
+            [
+              125.00763,
+              11.15137
+            ],
+            [
+              125.00405,
+              11.15004
+            ],
+            [
+              125.00113,
+              11.15158
+            ],
+            [
+              125.00591,
+              11.15455
+            ],
+            [
+              125.0073,
+              11.15734
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "F02",
+        "name": "East-central flood area",
+        "feature_type": "Flood",
+        "risk_level": "Low",
+        "capacity_or_notes": "NOAH 100-year rainfall scenario. Selected, simplified flood susceptibility area.",
+        "source_url": "https://services1.arcgis.com/RTK5Unh1Z71JKIiR/ArcGIS/rest/services/Leyte_Initial_Hazard_Mapping/FeatureServer/2",
+        "coordinate_source_url": "",
+        "source_feature": "OBJECTID 1; component 4114 (zero-based)",
+        "latitude": 11.15264,
+        "longitude": 124.99772
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "F03",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.98651,
+              11.14157
+            ],
+            [
+              124.98579,
+              11.14374
+            ],
+            [
+              124.98319,
+              11.13807
+            ],
+            [
+              124.97771,
+              11.13946
+            ],
+            [
+              124.97327,
+              11.13298
+            ],
+            [
+              124.97016,
+              11.13354
+            ],
+            [
+              124.97221,
+              11.12594
+            ],
+            [
+              124.96526,
+              11.12589
+            ],
+            [
+              124.96971,
+              11.12134
+            ],
+            [
+              124.97065,
+              11.12504
+            ],
+            [
+              124.97191,
+              11.12178
+            ],
+            [
+              124.9753,
+              11.12266
+            ],
+            [
+              124.97102,
+              11.11179
+            ],
+            [
+              124.9848,
+              11.11962
+            ],
+            [
+              124.98502,
+              11.12522
+            ],
+            [
+              124.98161,
+              11.12163
+            ],
+            [
+              124.98053,
+              11.12435
+            ],
+            [
+              124.97623,
+              11.12383
+            ],
+            [
+              124.97909,
+              11.12698
+            ],
+            [
+              124.97776,
+              11.13449
+            ],
+            [
+              124.98611,
+              11.13633
+            ],
+            [
+              124.98651,
+              11.14157
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "F03",
+        "name": "Southwest flood area",
+        "feature_type": "Flood",
+        "risk_level": "Moderate",
+        "capacity_or_notes": "NOAH 100-year rainfall scenario. Selected, simplified flood susceptibility area.",
+        "source_url": "https://services1.arcgis.com/RTK5Unh1Z71JKIiR/ArcGIS/rest/services/Leyte_Initial_Hazard_Mapping/FeatureServer/2",
+        "coordinate_source_url": "",
+        "source_feature": "OBJECTID 2; component 990 (zero-based)",
+        "latitude": 11.12668,
+        "longitude": 124.97699
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "F04",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              125.00567,
+              11.14623
+            ],
+            [
+              125.00246,
+              11.14553
+            ],
+            [
+              125.00462,
+              11.13982
+            ],
+            [
+              125.00235,
+              11.14291
+            ],
+            [
+              125.00206,
+              11.13984
+            ],
+            [
+              125.00351,
+              11.13902
+            ],
+            [
+              124.99994,
+              11.13814
+            ],
+            [
+              124.99915,
+              11.1291
+            ],
+            [
+              124.99797,
+              11.13065
+            ],
+            [
+              124.9954,
+              11.12994
+            ],
+            [
+              124.98895,
+              11.12357
+            ],
+            [
+              124.98995,
+              11.12266
+            ],
+            [
+              124.99371,
+              11.12444
+            ],
+            [
+              124.9952,
+              11.12208
+            ],
+            [
+              124.99637,
+              11.12428
+            ],
+            [
+              124.99528,
+              11.12669
+            ],
+            [
+              124.99821,
+              11.12685
+            ],
+            [
+              124.99963,
+              11.1251
+            ],
+            [
+              125.00448,
+              11.13129
+            ],
+            [
+              125.01043,
+              11.13307
+            ],
+            [
+              125.01072,
+              11.13517
+            ],
+            [
+              125.01236,
+              11.13435
+            ],
+            [
+              125.01212,
+              11.13941
+            ],
+            [
+              125.00773,
+              11.13998
+            ],
+            [
+              125.0079,
+              11.13745
+            ],
+            [
+              125.00691,
+              11.13972
+            ],
+            [
+              125.00884,
+              11.14079
+            ],
+            [
+              125.00391,
+              11.14263
+            ],
+            [
+              125.00392,
+              11.14525
+            ],
+            [
+              125.00567,
+              11.14623
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "F04",
+        "name": "Southeast flood area",
+        "feature_type": "Flood",
+        "risk_level": "Moderate",
+        "capacity_or_notes": "NOAH 100-year rainfall scenario. Selected, simplified flood susceptibility area.",
+        "source_url": "https://services1.arcgis.com/RTK5Unh1Z71JKIiR/ArcGIS/rest/services/Leyte_Initial_Hazard_Mapping/FeatureServer/2",
+        "coordinate_source_url": "",
+        "source_feature": "OBJECTID 2; component 1168 (zero-based)",
+        "latitude": 11.13341,
+        "longitude": 125.00249
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "F05",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              125.01215,
+              11.14411
+            ],
+            [
+              125.00229,
+              11.14671
+            ],
+            [
+              124.99799,
+              11.13345
+            ],
+            [
+              124.98934,
+              11.12772
+            ],
+            [
+              124.98642,
+              11.14166
+            ],
+            [
+              124.98611,
+              11.13633
+            ],
+            [
+              124.97841,
+              11.13548
+            ],
+            [
+              124.97641,
+              11.12302
+            ],
+            [
+              124.98593,
+              11.12449
+            ],
+            [
+              124.97865,
+              11.11595
+            ],
+            [
+              124.99915,
+              11.1291
+            ],
+            [
+              125.00311,
+              11.14616
+            ],
+            [
+              125.01254,
+              11.13346
+            ],
+            [
+              125.01804,
+              11.13428
+            ],
+            [
+              125.01215,
+              11.14411
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "F05",
+        "name": "Southern floodplain",
+        "feature_type": "Flood",
+        "risk_level": "High",
+        "capacity_or_notes": "NOAH 100-year rainfall scenario. Selected, simplified flood susceptibility area.",
+        "source_url": "https://services1.arcgis.com/RTK5Unh1Z71JKIiR/ArcGIS/rest/services/Leyte_Initial_Hazard_Mapping/FeatureServer/2",
+        "coordinate_source_url": "",
+        "source_feature": "OBJECTID 3; component 81 (zero-based)",
+        "latitude": 11.13214,
+        "longitude": 124.99331
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "F06",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.97926,
+              11.16611
+            ],
+            [
+              124.98236,
+              11.16492
+            ],
+            [
+              124.984,
+              11.16319
+            ],
+            [
+              124.98565,
+              11.16399
+            ],
+            [
+              124.98601,
+              11.16254
+            ],
+            [
+              124.98967,
+              11.16216
+            ],
+            [
+              124.99048,
+              11.16071
+            ],
+            [
+              124.99588,
+              11.15995
+            ],
+            [
+              124.997,
+              11.1631
+            ],
+            [
+              124.9979,
+              11.16183
+            ],
+            [
+              124.99743,
+              11.15939
+            ],
+            [
+              124.9987,
+              11.15785
+            ],
+            [
+              125.00136,
+              11.15819
+            ],
+            [
+              125.00219,
+              11.15991
+            ],
+            [
+              125.00402,
+              11.15953
+            ],
+            [
+              125.00201,
+              11.16036
+            ],
+            [
+              125.00081,
+              11.15847
+            ],
+            [
+              124.99844,
+              11.1593
+            ],
+            [
+              124.99845,
+              11.16165
+            ],
+            [
+              124.99718,
+              11.16355
+            ],
+            [
+              124.99608,
+              11.16302
+            ],
+            [
+              124.99588,
+              11.16049
+            ],
+            [
+              124.99049,
+              11.16134
+            ],
+            [
+              124.98985,
+              11.16261
+            ],
+            [
+              124.9883,
+              11.16253
+            ],
+            [
+              124.98547,
+              11.16454
+            ],
+            [
+              124.9841,
+              11.16391
+            ],
+            [
+              124.98073,
+              11.16665
+            ],
+            [
+              124.97762,
+              11.16766
+            ],
+            [
+              124.97773,
+              11.16956
+            ],
+            [
+              124.96967,
+              11.16988
+            ],
+            [
+              124.96704,
+              11.17297
+            ],
+            [
+              124.96365,
+              11.17236
+            ],
+            [
+              124.96247,
+              11.17472
+            ],
+            [
+              124.9601,
+              11.176
+            ],
+            [
+              124.96159,
+              11.17888
+            ],
+            [
+              124.96004,
+              11.18007
+            ],
+            [
+              124.96032,
+              11.18179
+            ],
+            [
+              124.95878,
+              11.18288
+            ],
+            [
+              124.95951,
+              11.1836
+            ],
+            [
+              124.95879,
+              11.18451
+            ],
+            [
+              124.96127,
+              11.18603
+            ],
+            [
+              124.96138,
+              11.18856
+            ],
+            [
+              124.95838,
+              11.19183
+            ],
+            [
+              124.95891,
+              11.18894
+            ],
+            [
+              124.95688,
+              11.18651
+            ],
+            [
+              124.95667,
+              11.19043
+            ],
+            [
+              124.95652,
+              11.1876
+            ],
+            [
+              124.95482,
+              11.18736
+            ],
+            [
+              124.9553,
+              11.18615
+            ],
+            [
+              124.95339,
+              11.18481
+            ],
+            [
+              124.95421,
+              11.18427
+            ],
+            [
+              124.9544,
+              11.18544
+            ],
+            [
+              124.95604,
+              11.18471
+            ],
+            [
+              124.95521,
+              11.18372
+            ],
+            [
+              124.95575,
+              11.18236
+            ],
+            [
+              124.95659,
+              11.18425
+            ],
+            [
+              124.95796,
+              11.18469
+            ],
+            [
+              124.95887,
+              11.18351
+            ],
+            [
+              124.95795,
+              11.18261
+            ],
+            [
+              124.96023,
+              11.18124
+            ],
+            [
+              124.95857,
+              11.17981
+            ],
+            [
+              124.95757,
+              11.18054
+            ],
+            [
+              124.95536,
+              11.17911
+            ],
+            [
+              124.95811,
+              11.17981
+            ],
+            [
+              124.95725,
+              11.17439
+            ],
+            [
+              124.95853,
+              11.17348
+            ],
+            [
+              124.96119,
+              11.17428
+            ],
+            [
+              124.9599,
+              11.17284
+            ],
+            [
+              124.96089,
+              11.17057
+            ],
+            [
+              124.95961,
+              11.17013
+            ],
+            [
+              124.96107,
+              11.17048
+            ],
+            [
+              124.95999,
+              11.17275
+            ],
+            [
+              124.96174,
+              11.17391
+            ],
+            [
+              124.96309,
+              11.17119
+            ],
+            [
+              124.96557,
+              11.17208
+            ],
+            [
+              124.96803,
+              11.17125
+            ],
+            [
+              124.96784,
+              11.16944
+            ],
+            [
+              124.96893,
+              11.16763
+            ],
+            [
+              124.97148,
+              11.1658
+            ],
+            [
+              124.97394,
+              11.16525
+            ],
+            [
+              124.97505,
+              11.16605
+            ],
+            [
+              124.97723,
+              11.16396
+            ],
+            [
+              124.97734,
+              11.16685
+            ],
+            [
+              124.97926,
+              11.16611
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "F06",
+        "name": "Central-west floodplain",
+        "feature_type": "Flood",
+        "risk_level": "High",
+        "capacity_or_notes": "NOAH 100-year rainfall scenario. Selected, simplified flood susceptibility area.",
+        "source_url": "https://services1.arcgis.com/RTK5Unh1Z71JKIiR/ArcGIS/rest/services/Leyte_Initial_Hazard_Mapping/FeatureServer/2",
+        "coordinate_source_url": "",
+        "source_feature": "OBJECTID 3; component 181 (zero-based)",
+        "latitude": 11.17341,
+        "longitude": 124.96948
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L01",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.95742,
+              11.2073
+            ],
+            [
+              124.95852,
+              11.20793
+            ],
+            [
+              124.95697,
+              11.20866
+            ],
+            [
+              124.9566,
+              11.20731
+            ],
+            [
+              124.95605,
+              11.20831
+            ],
+            [
+              124.95559,
+              11.20695
+            ],
+            [
+              124.95659,
+              11.20686
+            ],
+            [
+              124.95706,
+              11.20821
+            ],
+            [
+              124.95742,
+              11.2073
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "L01",
+        "name": "Northwest slope pocket",
+        "feature_type": "Landslide",
+        "risk_level": "Low",
+        "capacity_or_notes": "NOAH landslide susceptibility. Selected, simplified area.",
+        "source_url": "https://services1.arcgis.com/RTK5Unh1Z71JKIiR/ArcGIS/rest/services/Leyte_Initial_Hazard_Mapping/FeatureServer/3",
+        "coordinate_source_url": "",
+        "source_feature": "OBJECTID 1; component 2988 (zero-based)",
+        "latitude": 11.20771,
+        "longitude": 124.9569
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L02",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.96652,
+              11.17154
+            ],
+            [
+              124.9656,
+              11.17173
+            ],
+            [
+              124.96642,
+              11.17055
+            ],
+            [
+              124.96551,
+              11.171
+            ],
+            [
+              124.96513,
+              11.17019
+            ],
+            [
+              124.96697,
+              11.17054
+            ],
+            [
+              124.96652,
+              11.17154
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "L02",
+        "name": "West-central slope pocket",
+        "feature_type": "Landslide",
+        "risk_level": "Low",
+        "capacity_or_notes": "NOAH landslide susceptibility. Selected, simplified area.",
+        "source_url": "https://services1.arcgis.com/RTK5Unh1Z71JKIiR/ArcGIS/rest/services/Leyte_Initial_Hazard_Mapping/FeatureServer/3",
+        "coordinate_source_url": "",
+        "source_feature": "OBJECTID 1; component 807 (zero-based)",
+        "latitude": 11.17088,
+        "longitude": 124.9661
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L03",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.9587,
+              11.19319
+            ],
+            [
+              124.96251,
+              11.18892
+            ],
+            [
+              124.96109,
+              11.18098
+            ],
+            [
+              124.96602,
+              11.17887
+            ],
+            [
+              124.96454,
+              11.17779
+            ],
+            [
+              124.96646,
+              11.17733
+            ],
+            [
+              124.96608,
+              11.17498
+            ],
+            [
+              124.97034,
+              11.18128
+            ],
+            [
+              124.96843,
+              11.18319
+            ],
+            [
+              124.96812,
+              11.17849
+            ],
+            [
+              124.96759,
+              11.18148
+            ],
+            [
+              124.96558,
+              11.18257
+            ],
+            [
+              124.9642,
+              11.18132
+            ],
+            [
+              124.96756,
+              11.17759
+            ],
+            [
+              124.96365,
+              11.18087
+            ],
+            [
+              124.9633,
+              11.18286
+            ],
+            [
+              124.96569,
+              11.18492
+            ],
+            [
+              124.96312,
+              11.18413
+            ],
+            [
+              124.96288,
+              11.1891
+            ],
+            [
+              124.9587,
+              11.19319
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "L03",
+        "name": "Western slope belt",
+        "feature_type": "Landslide",
+        "risk_level": "Moderate",
+        "capacity_or_notes": "NOAH landslide susceptibility. Selected, simplified area.",
+        "source_url": "https://services1.arcgis.com/RTK5Unh1Z71JKIiR/ArcGIS/rest/services/Leyte_Initial_Hazard_Mapping/FeatureServer/3",
+        "coordinate_source_url": "",
+        "source_feature": "OBJECTID 2; component 342 (zero-based)",
+        "latitude": 11.18167,
+        "longitude": 124.96511
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L04",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.96479,
+              11.15935
+            ],
+            [
+              124.96579,
+              11.15835
+            ],
+            [
+              124.96662,
+              11.15952
+            ],
+            [
+              124.96752,
+              11.15788
+            ],
+            [
+              124.9689,
+              11.15914
+            ],
+            [
+              124.9699,
+              11.1576
+            ],
+            [
+              124.9723,
+              11.16075
+            ],
+            [
+              124.97385,
+              11.16019
+            ],
+            [
+              124.97396,
+              11.16164
+            ],
+            [
+              124.97204,
+              11.16219
+            ],
+            [
+              124.9712,
+              11.16075
+            ],
+            [
+              124.97223,
+              11.16364
+            ],
+            [
+              124.9736,
+              11.16318
+            ],
+            [
+              124.97132,
+              11.16428
+            ],
+            [
+              124.97121,
+              11.16211
+            ],
+            [
+              124.96929,
+              11.16185
+            ],
+            [
+              124.9713,
+              11.16202
+            ],
+            [
+              124.9713,
+              11.16111
+            ],
+            [
+              124.96883,
+              11.1614
+            ],
+            [
+              124.96809,
+              11.15987
+            ],
+            [
+              124.97001,
+              11.15977
+            ],
+            [
+              124.969,
+              11.15941
+            ],
+            [
+              124.96608,
+              11.16061
+            ],
+            [
+              124.96736,
+              11.16114
+            ],
+            [
+              124.96754,
+              11.16014
+            ],
+            [
+              124.96829,
+              11.1624
+            ],
+            [
+              124.96563,
+              11.16242
+            ],
+            [
+              124.96571,
+              11.16124
+            ],
+            [
+              124.96507,
+              11.16125
+            ],
+            [
+              124.96369,
+              11.15999
+            ],
+            [
+              124.96479,
+              11.15935
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "L04",
+        "name": "Southwest slope pocket",
+        "feature_type": "Landslide",
+        "risk_level": "Moderate",
+        "capacity_or_notes": "NOAH landslide susceptibility. Selected, simplified area.",
+        "source_url": "https://services1.arcgis.com/RTK5Unh1Z71JKIiR/ArcGIS/rest/services/Leyte_Initial_Hazard_Mapping/FeatureServer/3",
+        "coordinate_source_url": "",
+        "source_feature": "OBJECTID 2; component 55 (zero-based)",
+        "latitude": 11.16051,
+        "longitude": 124.96887
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L05",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.98138,
+              11.1907
+            ],
+            [
+              124.98096,
+              11.19603
+            ],
+            [
+              124.98598,
+              11.19374
+            ],
+            [
+              124.98318,
+              11.19882
+            ],
+            [
+              124.98745,
+              11.19355
+            ],
+            [
+              124.98664,
+              11.20051
+            ],
+            [
+              124.97244,
+              11.20748
+            ],
+            [
+              124.97848,
+              11.20798
+            ],
+            [
+              124.98173,
+              11.21501
+            ],
+            [
+              124.97828,
+              11.21901
+            ],
+            [
+              124.98185,
+              11.21782
+            ],
+            [
+              124.97894,
+              11.22217
+            ],
+            [
+              124.97222,
+              11.21679
+            ],
+            [
+              124.97512,
+              11.2249
+            ],
+            [
+              124.96741,
+              11.22288
+            ],
+            [
+              124.96432,
+              11.21214
+            ],
+            [
+              124.9767,
+              11.20202
+            ],
+            [
+              124.97574,
+              11.19489
+            ],
+            [
+              124.98138,
+              11.1907
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "L05",
+        "name": "Northern slope belt",
+        "feature_type": "Landslide",
+        "risk_level": "High",
+        "capacity_or_notes": "NOAH landslide susceptibility. Selected, simplified area.",
+        "source_url": "https://services1.arcgis.com/RTK5Unh1Z71JKIiR/ArcGIS/rest/services/Leyte_Initial_Hazard_Mapping/FeatureServer/3",
+        "coordinate_source_url": "",
+        "source_feature": "OBJECTID 3; component 97 (zero-based)",
+        "latitude": 11.2096,
+        "longitude": 124.97539
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L06",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.98576,
+              11.20106
+            ],
+            [
+              124.9877,
+              11.20792
+            ],
+            [
+              124.98552,
+              11.20685
+            ],
+            [
+              124.98298,
+              11.20985
+            ],
+            [
+              124.98573,
+              11.20974
+            ],
+            [
+              124.98837,
+              11.21148
+            ],
+            [
+              124.98309,
+              11.2137
+            ],
+            [
+              124.98256,
+              11.21491
+            ],
+            [
+              124.98107,
+              11.21212
+            ],
+            [
+              124.98152,
+              11.21022
+            ],
+            [
+              124.98023,
+              11.20905
+            ],
+            [
+              124.98087,
+              11.20869
+            ],
+            [
+              124.98031,
+              11.20733
+            ],
+            [
+              124.98158,
+              11.20615
+            ],
+            [
+              124.98332,
+              11.20641
+            ],
+            [
+              124.98313,
+              11.20451
+            ],
+            [
+              124.9845,
+              11.20487
+            ],
+            [
+              124.98403,
+              11.20216
+            ],
+            [
+              124.98576,
+              11.20106
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "L06",
+        "name": "Northeast slope pocket",
+        "feature_type": "Landslide",
+        "risk_level": "High",
+        "capacity_or_notes": "NOAH landslide susceptibility. Selected, simplified area.",
+        "source_url": "https://services1.arcgis.com/RTK5Unh1Z71JKIiR/ArcGIS/rest/services/Leyte_Initial_Hazard_Mapping/FeatureServer/3",
+        "coordinate_source_url": "",
+        "source_feature": "OBJECTID 3; component 101 (zero-based)",
+        "latitude": 11.20843,
+        "longitude": 124.98406
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "E01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.98231,
+          11.13243
+        ]
+      },
+      "properties": {
+        "id": "E01",
+        "name": "Cangumbang Elementary School",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "DSWD reported use during January 2017 flooding. Current activation and capacity are unverified.",
+        "source_url": "https://old.dswd.gov.ph/dswd-in-tacloban-monitoring-status-of-evacuees-from-flashfloods-in-region-8/",
+        "coordinate_source_url": "https://mapcarta.com/W942023052",
+        "source_feature": "",
+        "latitude": 11.13243,
+        "longitude": 124.98231
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "E02",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.97464,
+          11.11764
+        ]
+      },
+      "properties": {
+        "id": "E02",
+        "name": "San Antonio Barangay Hall",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "DSWD reported use during January 2017 flooding. Current activation and capacity are unverified.",
+        "source_url": "https://old.dswd.gov.ph/dswd-in-tacloban-monitoring-status-of-evacuees-from-flashfloods-in-region-8/",
+        "coordinate_source_url": "https://mapcarta.com/W245757263",
+        "source_feature": "",
+        "latitude": 11.11764,
+        "longitude": 124.97464
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "E03",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.98815,
+          11.14867
+        ]
+      },
+      "properties": {
+        "id": "E03",
+        "name": "Tacuranga Barangay Hall",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "DSWD reported use during January 2017 flooding. Current activation and capacity are unverified.",
+        "source_url": "https://old.dswd.gov.ph/dswd-in-tacloban-monitoring-status-of-evacuees-from-flashfloods-in-region-8/",
+        "coordinate_source_url": "https://mapcarta.com/W245204185",
+        "source_feature": "",
+        "latitude": 11.14867,
+        "longitude": 124.98815
+      }
+    }
+  ]
+}
