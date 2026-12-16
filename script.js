@@ -269,8 +269,10 @@ function initializeMap() {
       const collection = L.geoJSON(data, {
         style: ({ properties }) => isShelter(properties) ? shelterStyle(properties) : ({
           color: colorFor(properties),
-          weight: 2,
-          fillOpacity: 0.33,
+          weight: 1.25,
+          opacity: 0.8,
+          fillOpacity: 0.19,
+          smoothFactor: 0.35,
           dashArray: properties.feature_type === "Landslide" ? "5 4" : null,
         }),
         pointToLayer: (feature, position) => L.circleMarker(position, shelterStyle(feature.properties)),
